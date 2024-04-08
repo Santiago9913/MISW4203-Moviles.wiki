@@ -5,7 +5,7 @@
 * Cristian Camilo Pinzon Hernandez – [cc.pinzonh1@uniandes.edu.co](mailto:cc.pinzonh1@uniandes.edu.co)
 
 # Link de la reunión
-* [Inception 1ra reunión ](https://uniandes-my.sharepoint.com/:v:/r/personal/s_fajardot_uniandes_edu_co/Documents/MISO/Moviles/Semana%201/GMT20240405-005606_Recording_2560x1080.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vRlrdE)
+* [Video - Inception 1ra reunión ](https://uniandes-my.sharepoint.com/:v:/r/personal/s_fajardot_uniandes_edu_co/Documents/MISO/Moviles/Semana%201/GMT20240405-005606_Recording_2560x1080.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vRlrdE)
 
 # Acuerdos
 1.	La asistencia a la reunión semanal, idealmente los lunes a las 8pm. En caso de no poder asistir, avisar con antelación.
