@@ -10,6 +10,3 @@ Los prototipos pueden ser encontrados en el siguiente [link](https://www.figma.c
 
 # Grabaciones
 * [Weekly](https://uniandes-my.sharepoint.com/:v:/g/personal/s_fajardot_uniandes_edu_co/ET0ucq2l05tKj-nwfYRxH2kBJ7Mndxt1mOTdCFhUaEdAmg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zisprB)
-
-# Retrospectiva
-* 
