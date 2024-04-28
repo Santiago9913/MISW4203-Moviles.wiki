@@ -6,6 +6,7 @@
 [Inception / Sprint 0](https://miro.com/app/board/uXjVKTk79vs=/?share_link_id=361739798051)
 ## Estrategias de pruebas
 [EstrategiasPruebas.pdf](https://github.com/Santiago9913/MISW4203-Moviles/files/15144118/EstrategiasPruebas.pdf)
+
 [Estrategia Link secundario](https://uniandes-my.sharepoint.com/:w:/g/personal/s_fajardot_uniandes_edu_co/EWihYgAUdXdNuZCsJRnx_RIBmOfnLcS_szpXBOIXAc7qUg?e=5tgnlU)
 
 
