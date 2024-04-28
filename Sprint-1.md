@@ -1,6 +1,7 @@
 ## Reunión Semanal
-[Weekly](https://uniandes-my.sharepoint.com/:v:/g/personal/s_fajardot_uniandes_edu_co/EYnu1EZAJ_dOq9js3xYQoY0BMHd4JCTWAJ1gpciXKOI3gg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4YDPkU)
+[Weekly w3](https://uniandes-my.sharepoint.com/:v:/g/personal/s_fajardot_uniandes_edu_co/EYnu1EZAJ_dOq9js3xYQoY0BMHd4JCTWAJ1gpciXKOI3gg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4YDPkU)
 
+[Weekly w4](https://uniandes-my.sharepoint.com/:v:/r/personal/s_fajardot_uniandes_edu_co/Documents/Grabaciones/Weekly%20Moviles-20240422_204333-Meeting%20Recording.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Pdrxs9)
 ## Retrospectiva
 [Inception / Sprint 0](https://miro.com/app/board/uXjVKTk79vs=/?share_link_id=361739798051)
 ## Estrategias de pruebas
