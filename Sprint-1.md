@@ -13,18 +13,15 @@
 
 ### Diagrama de componentes 
 
-![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/ba568051-a6d6-474d-835b-5b2201be9567)
-
+![Component Diagram1](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/b335d937-e81e-43d2-b651-c83312930fc5)
 
 ### Diagrama de paquetes
 
-![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/c0ce9777-debc-4bfc-bfa0-1070231ac150)
-
+![Package Diagram Vinilos](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/5b9c8eb1-5fc5-4d88-a7a6-78df41996986)
 
 ### Diagrama de clases
 
-![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/ebe9b4ba-d980-419b-976d-6e96f4fed459)
-
+![Class Diagram vinilos](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/c8997456-2baa-4c54-9ab6-e5508eae4758)
 
 ## Reporte de incidencias 
 * [Botón de regresar no funciona como se espera #52](https://github.com/Santiago9913/MISW4203-Moviles/issues/52)
