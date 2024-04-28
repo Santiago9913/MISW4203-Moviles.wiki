@@ -8,3 +8,7 @@
 [Estrategia](https://uniandes-my.sharepoint.com/:w:/g/personal/s_fajardot_uniandes_edu_co/EWihYgAUdXdNuZCsJRnx_RIBmOfnLcS_szpXBOIXAc7qUg?e=5tgnlU)
 
 ## Diseños
+
+
+## Reporte de incidencias 
+* [Botón de regresar no funciona como se espera #52](https://github.com/Santiago9913/MISW4203-Moviles/issues/52)
