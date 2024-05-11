@@ -5,6 +5,10 @@
 
 ## Retrospectiva
 [Sprint 1](https://miro.com/app/board/uXjVKNIy_u8=/?share_link_id=920462452126)
+
+## Burndown Chart Sprint 1
+![Burndown chart](https://github.com/Santiago9913/MISW4203-Moviles/assets/142235794/c7407da6-416f-4266-965f-5bc5c4f1f979)
+
 ## Estrategias de pruebas
 
 
