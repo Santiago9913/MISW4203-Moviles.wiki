@@ -15,5 +15,21 @@ Aunque el burndown chart refleja que no se hizo progreso en las historias de usu
 ## Estrategias de pruebas
 [Estrategia de pruebas iteración 2](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EYSOnqrjcBhFhr-ASUNAPQUBMYAgs1ZfbEv74Y4QjlMvkg?email=j.castanov%40uniandes.edu.co&e=V0cMyF)
 
+## Diseños
+### Diagrama de contexto
+![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/f2dc65bb-c4ff-42a0-a1d1-7abcc9973c0c)
+
+### Diagrama de componentes 
+
+![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/818585f5-9ded-4e8f-b7f3-c60314432557)
+
+### Diagrama de paquetes
+
+![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/00090999-5573-46db-8dbf-8c3db840967f)
+
+### Diagrama de clases
+
+![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/d2e5159a-04e2-432d-8175-b45ffaac07c5)
+
 ## Micro-optimizaciones
 [documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/ERWei2iRBOhLuRJ3UbxYeyMBUUgL8efoQyzXKtqg7rFCDQ?email=j.castanov%40uniandes.edu.co&e=f1Ml0Z)
