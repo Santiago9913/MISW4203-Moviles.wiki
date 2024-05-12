@@ -9,7 +9,8 @@
 ## Burndown Chart Sprint 1
 ![Burndown chart](https://github.com/Santiago9913/MISW4203-Moviles/assets/142235794/c7407da6-416f-4266-965f-5bc5c4f1f979)
 
+## Reflexión de la estimación de la iteración 1
+Aunque el burndown chart refleja que no se hizo progreso en las historias de usuario durante la primera semana, esto se debió a la priorización de tareas relacionadas con la creación, estructuración y navegación de la aplicación. Además, dado que era la primera vez que los desarrolladores tenían la oportunidad de codificar una aplicación, los tiempos de desarrollo fueron ligeramente más extensos de lo habitual. Sin embargo, una vez superada esta etapa inicial, el equipo se esforzó al máximo para completar todas las tareas del backlog de la iteración de manera satisfactoria.
+
 ## Estrategias de pruebas
 [Estrategia de pruebas iteración 2](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/[EstrategiaPruebas.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/EstrategiaPruebas.docx?d=waa9e8e8470e3451886bf804943403d05&csf=1&web=1&e=E9kHpt)?d=waa9e8e8470e3451886bf804943403d05&csf=1&web=1&e=E9kHpt)
-
-## Reporte de incidencias 
