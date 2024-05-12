@@ -10,6 +10,6 @@
 ![Burndown chart](https://github.com/Santiago9913/MISW4203-Moviles/assets/142235794/c7407da6-416f-4266-965f-5bc5c4f1f979)
 
 ## Estrategias de pruebas
-
+[Estrategia de pruebas iteración 2](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/[EstrategiaPruebas.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/EstrategiaPruebas.docx?d=waa9e8e8470e3451886bf804943403d05&csf=1&web=1&e=E9kHpt)?d=waa9e8e8470e3451886bf804943403d05&csf=1&web=1&e=E9kHpt)
 
 ## Reporte de incidencias 
