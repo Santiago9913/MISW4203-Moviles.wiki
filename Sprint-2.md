@@ -14,3 +14,6 @@ Aunque el burndown chart refleja que no se hizo progreso en las historias de usu
 
 ## Estrategias de pruebas
 [Estrategia de pruebas iteración 2](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/[EstrategiaPruebas.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/EstrategiaPruebas.docx?d=waa9e8e8470e3451886bf804943403d05&csf=1&web=1&e=E9kHpt)?d=waa9e8e8470e3451886bf804943403d05&csf=1&web=1&e=E9kHpt)
+
+## Micro-optimizaciones
+[documento de resumen](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/[Microoptimizaciones.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/Microoptimizaciones.docx?d=w688b9e1504914be8b9127751bc587b23&csf=1&web=1&e=kwjNyd)?d=w688b9e1504914be8b9127751bc587b23&csf=1&web=1&e=kwjNyd)
