@@ -13,7 +13,7 @@
 Aunque el burndown chart refleja que no se hizo progreso en las historias de usuario durante la primera semana, esto se debió a la priorización de tareas relacionadas con la creación, estructuración y navegación de la aplicación. Además, dado que era la primera vez que los desarrolladores tenían la oportunidad de codificar una aplicación, los tiempos de desarrollo fueron ligeramente más extensos de lo habitual. Sin embargo, una vez superada esta etapa inicial, el equipo se esforzó al máximo para completar todas las tareas del backlog de la iteración de manera satisfactoria.
 
 ## Estrategias de pruebas
-[Estrategia de pruebas iteración 2](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/[EstrategiaPruebas.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/EstrategiaPruebas.docx?d=waa9e8e8470e3451886bf804943403d05&csf=1&web=1&e=E9kHpt)?d=waa9e8e8470e3451886bf804943403d05&csf=1&web=1&e=E9kHpt)
+[Estrategia de pruebas iteración 2](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EYSOnqrjcBhFhr-ASUNAPQUBMYAgs1ZfbEv74Y4QjlMvkg?email=j.castanov%40uniandes.edu.co&e=V0cMyF)
 
 ## Micro-optimizaciones
-[documento de resumen](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/[Microoptimizaciones.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/df_hernandezp12_uniandes_edu_co/Documents/Apps%20moviles/EntregaIteracion2/Microoptimizaciones.docx?d=w688b9e1504914be8b9127751bc587b23&csf=1&web=1&e=kwjNyd)?d=w688b9e1504914be8b9127751bc587b23&csf=1&web=1&e=kwjNyd)
+[documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/ERWei2iRBOhLuRJ3UbxYeyMBUUgL8efoQyzXKtqg7rFCDQ?email=j.castanov%40uniandes.edu.co&e=f1Ml0Z)
