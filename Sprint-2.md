@@ -17,7 +17,7 @@ Aunque el burndown chart refleja que no se hizo progreso en las historias de usu
 
 ## Diseños
 ### Diagrama de contexto
-![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/f2dc65bb-c4ff-42a0-a1d1-7abcc9973c0c)
+![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/925ef57f-b3eb-4e08-a83d-ccc36c2e729d)
 
 ### Diagrama de componentes 
 
