@@ -33,3 +33,6 @@ Aunque el burndown chart refleja que no se hizo progreso en las historias de usu
 
 ## Micro-optimizaciones
 [documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/ERWei2iRBOhLuRJ3UbxYeyMBUUgL8efoQyzXKtqg7rFCDQ?email=j.castanov%40uniandes.edu.co&e=f1Ml0Z)
+
+## Perfilamiento
+[Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EXOXcpwdUxxPpDnfyZfLGcoB_pt-OWIXXdZZIo0Bki8tiQ?email=j.castanov%40uniandes.edu.co&e=YjyElN)
