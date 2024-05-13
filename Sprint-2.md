@@ -14,7 +14,7 @@ Aunque el burndown chart refleja que no se hizo progreso en las historias de usu
 
 ## Estrategias de pruebas
 [Estrategia de pruebas iteración 2](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EYSOnqrjcBhFhr-ASUNAPQUBMYAgs1ZfbEv74Y4QjlMvkg?email=j.castanov%40uniandes.edu.co&e=V0cMyF)
-- Las pruebas manuales se realizaron al finalizar cada PR y se adjuntaron al detalle de cada uno de ellos 
+- Las pruebas manuales se realizaron al finalizar cada PR y se adjuntaron un video al detalle de cada uno de ellos 
 ## Diseños
 ### Diagrama de contexto
 ![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/925ef57f-b3eb-4e08-a83d-ccc36c2e729d)
