@@ -4,3 +4,6 @@
 [Semana 8](https://uniandes-my.sharepoint.com/:v:/r/personal/s_fajardot_uniandes_edu_co/Documents/Grabaciones/Weekly%20Moviles-20240520_202549-Meeting%20Recording.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Lex0TG)
 ## Retrospectiva sprint 2
 [Tablero](https://miro.com/app/board/uXjVKH366Os=/)
+
+## Micro optimizaciones
+[Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/cc_pinzonh1_uniandes_edu_co/EXZUKyR-fQdDiicEeeA0beEBiDjbYcBc0Zc9bAW5nTPzuQ?e=IR9fE7)
