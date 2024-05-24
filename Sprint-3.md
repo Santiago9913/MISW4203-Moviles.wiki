@@ -6,4 +6,4 @@
 [Tablero](https://miro.com/app/board/uXjVKH366Os=/)
 
 ## Micro optimizaciones
-[Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/cc_pinzonh1_uniandes_edu_co/EXZUKyR-fQdDiicEeeA0beEBiDjbYcBc0Zc9bAW5nTPzuQ?e=IR9fE7)
+[Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/cc_pinzonh1_uniandes_edu_co/EXZUKyR-fQdDiicEeeA0beEBiDjbYcBc0Zc9bAW5nTPzuQ?e=IR9fE7)
