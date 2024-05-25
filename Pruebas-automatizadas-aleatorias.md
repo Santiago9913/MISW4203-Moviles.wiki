@@ -7,3 +7,30 @@
 
 
 ### Resultados
+
+#### Prueba Robo, Small Phone, 4.7in/12cm (Arm), virtual, nivel de API 26
+
+**Información general**
+<img width="1218" alt="Captura de Pantalla 2024-05-25 a la(s) 3 52 04 p m" src="https://github.com/Santiago9913/MISW4203-Moviles/assets/142068448/6ae1f51a-2932-4001-863e-100dce183da3">
+
+**Accesibilidad**
+<img width="1220" alt="Captura de Pantalla 2024-05-25 a la(s) 3 59 17 p m" src="https://github.com/Santiago9913/MISW4203-Moviles/assets/142068448/98ad6ec7-1a2d-4161-b002-5eabf9f0dba1">
+
+**Enlaces**
+
+[Grafos de navegación](https://console.firebase.google.com/u/0/project/vinilos-ba34e/testlab/histories/bh.f859ba2be6666ece/matrices/4660581474959014915/executions/bs.56364f42237a7bbf/screenshots?hl=es-419)
+
+***
+
+***
+
+#### Prueba Robo, Medium Phone, 6.4in/16cm (Arm), virtual, nivel de API 30
+**Accesibilidad**
+<img width="1214" alt="Captura de Pantalla 2024-05-25 a la(s) 4 01 05 p m" src="https://github.com/Santiago9913/MISW4203-Moviles/assets/142068448/a37e19bb-b458-490c-a94a-60e142779740">
+
+**Accesibilidad**
+<img width="1227" alt="Captura de Pantalla 2024-05-25 a la(s) 4 01 46 p m" src="https://github.com/Santiago9913/MISW4203-Moviles/assets/142068448/3ffb6549-494d-4370-a125-661d82bc09da">
+
+**Enlaces**
+
+[Grafos de navegación](https://fff63159431193447633f1966fbdc00fe60d9b10648853059f90530-apidata.googleusercontent.com/download/storage/v1/b/test-lab-t4ch1zy49y0um-yxrmj97i2dfma/o/web-build_20240525_8ndp%2FMediumPhone.arm-30-en_US-portrait%2Fartifacts%2Foutput%2Fsitemap.png?jk=ASOpP9hD-tNnHfCqIOnBfokKIgXh54ULofzayGXE6J8Rg5HMNK7Ro_wPKHkNLPQfDDwBm0kJgdK3DEYzPWTqwXf_FRW5uLf7vhyLbBkWpT5jDkTns6bfDxAm_u47TpTUObD51f5rTNmA-JIXuwzvfFnQ8OVYx4r3MCh3vkWOD7pjzHSC_jirGYgbXn-z3nfqBGp6YFUsYMd3IcQEPI1UxfUQ1gUn7rDaWz2Vc8BMw1JZrM3LZaRj4MnB5QBm3dAaa82leERKvTMkaIDZoCoz40qC0VEqYwU-3WKScRrRrqOBHwXL6lX5967AZldA8aALU5Rbz9LVcNfDjFjbw0Eoo9W8lK4BiyyZeiKzRrv_5og91zmDGVAqf7bQt8SQ2ukhOIb5aaPk0oOM8avAf6gcqn526AyWSHciE47brKDa-BPImmIhHV4_VsL4H7TB1PIwP58y1hNy08wO6DvD9YlHuW8wP0GIBQG3-HrEj_nnpTaesfQsU1pKFzm1bgiWd8ThRE-Tm2WtU7sbOCyncGxR56X6PX8xG680HM23-iPKRMXzHIo641gUYWqyT5yHfhpfFF1Euh_sotD1YaVFMDBqKMff7whv17taqr7xVdIx6q0WSEQh3Nrho3HaRjcOeVSVQcXqJw-6vcMTO0dOnjR_ToEa3Ud8T0obheK2m7r-Ae6BC1EZMTdRg_tMgs-OxZhiluB8DngSvbtBijtmN9yZms6lq6b23VsYJkDWa_GGa1amffjwDWkWBuItOjgLcTTDidd0jwGJ_rYY6d0XRwqOUJ2TopzN14GOHzLgrmeUOqpo0K1L04THfhE_wLHdrTLnUGgw5AWFvu6Kv0H8_MhgxrY5kwRONEo9I2aGFD6h1Dq7QViF8IvF80lxUP0NVaHoz3wlPy2pVhnKefu_wlgiUtISGiNH0wMKGi8L37-yQpwha-BvR1CIHt-d1qmv5RgxGZX76E7QmoXeqs6h7Usau1dM7OGP3trV-HKVu25Mi7H0JaILPUu3tw6HweXRiyxAR6H6n2-X_UudAIlKZJVtr8JvbtbOAbakn3G0l7-_mRRhGa6wZLLlGu-DqU4xaXOeHzXHcFsQ9-LnHPD1kUrNXKFjzkdgHYMwJws-ngUPZUBQfdggw8wdqvc7K-dIajiRp0zf-AD5KyvIRd2KqQ4botNpVworcqLYiUklX11nVnBovGkSXOFhnVu63XHJAmJoXzHlJch3go7Sb8yUWLmH-JP0lxzkCs46MlBEATK8s19SCCV0_wsMvay1y2_-w-d20vhFq4diyl0EvRU6DqpLs4RSW3jw2LZTyeY&isca=1)
