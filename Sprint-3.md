@@ -10,3 +10,6 @@
 
 ## Revisión de accesibilidad
 [Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EVRO2tRUaZNLgCHUuR4jDxMBiaCYFtjQtyeRMALuYuRBmQ?email=j.castanov%40uniandes.edu.co&e=FWngjK)
+
+## Reporte de perfilamiento
+[Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EUx1MGB34g9Cj-PGI0imVJcBUoIIqMJhWtpE1wvp7trrNQ?email=j.castanov%40uniandes.edu.co&e=aEIQMs)
