@@ -26,12 +26,15 @@ En la gráfica del burndown chart se evidencia que durante la mayor parte del sp
 
 ### Diagrama de componentes 
 
+![Component Diagram1](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/d5da4684-0eff-4d5f-9708-587389bb4a98)
+
 
 ### Diagrama de paquetes
 
 
 ### Diagrama de clases
 
+![Class Diagram vinilos](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/96c8bc12-63a7-4dea-9aaa-ddfe1b85f93f)
 
 
 ## Deuda técnica
