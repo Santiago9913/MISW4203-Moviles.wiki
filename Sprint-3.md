@@ -15,7 +15,7 @@ En la gráfica del burndown chart se evidencia que durante la mayor parte del sp
 [Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EVRO2tRUaZNLgCHUuR4jDxMBiaCYFtjQtyeRMALuYuRBmQ?email=j.castanov%40uniandes.edu.co&e=FWngjK)
 
 ## Reporte de perfilamiento
-[Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EUx1MGB34g9Cj-PGI0imVJcBUoIIqMJhWtpE1wvp7trrNQ?email=j.castanov%40uniandes.edu.co&e=aEIQMs)
+[Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/s_fajardot_uniandes_edu_co/EZoUOktOwrVIivqmwse3Dc0BWlG0gMh7lXW8dKM1kftjvg?e=G5tUyE)
 
 ## Estrategia de pruebas
 [Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/j_dejesus_uniandes_edu_co/Ed0ya_yHAc5DpUkbNjom1GUB8BugjgTAnHYO2igLr0roZA?email=j.castanov%40uniandes.edu.co&e=2aaWx1)
