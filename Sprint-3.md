@@ -16,3 +16,30 @@
 
 ## Estrategia de pruebas
 [Documento de resumen](https://uniandes-my.sharepoint.com/:w:/r/personal/j_dejesus_uniandes_edu_co/Documents/Estrategias%20de%20pruebas%20iteracion%20%23v3.0.docx?d=wfc6b32dd018743cea5491b363a26d465&csf=1&web=1&e=oVn9Jc)
+
+## Deuda técnica
+* **Cache**
+
+Según comentarios de la entrega #2 se debe implementar cache para todas las historias de usuario.  
+
+**Antes del ajuste:**
+
+El componente Repository asociado a los componentes (Album, Artist y Collector) cada que eran invocados realizaban los llamados al backend. 
+
+**Después de ajuste:**
+
+Cada Repository implementa un cache en memoria. Dicho cache soporta las operaciones necesarias para cubrir las historias de usuario. 
+
+* **ANRs y Memory Leaks**
+
+Según comentarios de la entrega #2 se debe hacer un correcto uso de coroutinas, donde el viewmodel es el encargado de hacer el llamado de las suspend fuctions por medio del viewmodelscope. 
+
+**Antes del ajuste:**
+
+Cada vista del composable era en responsable de manejar el scope de los llamados a los repositorios.  
+
+**Despues de los ajustes:**
+
+Cada ViewModel de cada componente (Album, Artist y Collector) son los encargados de gestionar el viewModelScope con un thread IO. 
+
+[PR relacionado](https://github.com/Santiago9913/MISW4203-Moviles/pull/84)
