@@ -4,7 +4,10 @@
 [Semana 8](https://uniandes-my.sharepoint.com/:v:/r/personal/s_fajardot_uniandes_edu_co/Documents/Grabaciones/Weekly%20Moviles-20240520_202549-Meeting%20Recording.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Lex0TG)
 ## Retrospectiva sprint 2
 [Tablero](https://miro.com/app/board/uXjVKH366Os=/)
-
+## Burndown Chart iteración 2
+![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142235794/d2909207-0fa9-4c97-b90e-fb023cdf42a7)
+## Reflexión de la estimación de la iteración 2
+En la gráfica del burndown chart se evidencia que durante la mayor parte del sprint estuvimos por debajo de la línea estimada. Esto se debe a que como equipo nos propusimos terminar las historias de usuario del sprint para poder dedicar más tiempo a las tareas restantes (caché, perfilamiento, micro-optimizaciones, etc.). Aunque no se logró el resultado esperado en el producto final, concluimos que fue un sprint en el que se avanzó significativamente y en el que se cumplieron la mayoría de las metas propuestas.
 ## Micro optimizaciones
 [Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EZQf_x7S4ERGrAG98TZazHYBdMCVsfgqFOjNP4qJBYwrWw?email=j.castanov%40uniandes.edu.co&e=8r1aEM)
 
