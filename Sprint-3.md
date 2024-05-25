@@ -7,3 +7,6 @@
 
 ## Micro optimizaciones
 [Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/cc_pinzonh1_uniandes_edu_co/EXZUKyR-fQdDiicEeeA0beEBiDjbYcBc0Zc9bAW5nTPzuQ?e=IR9fE7)
+
+## Revisión de accesibilidad
+[Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EVRO2tRUaZNLgCHUuR4jDxMBiaCYFtjQtyeRMALuYuRBmQ?email=j.castanov%40uniandes.edu.co&e=FWngjK)
