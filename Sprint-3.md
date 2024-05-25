@@ -15,4 +15,4 @@
 [Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EUx1MGB34g9Cj-PGI0imVJcBUoIIqMJhWtpE1wvp7trrNQ?email=j.castanov%40uniandes.edu.co&e=aEIQMs)
 
 ## Estrategia de pruebas
-[Documento de resumen](https://uniandes-my.sharepoint.com/:w:/g/personal/df_hernandezp12_uniandes_edu_co/EQaI5-SPqRBDv0F6AjikQBABKHgc4gK_cewFz50c-aNt9w?email=j.castanov%40uniandes.edu.co&e=PzF7qR)
+[Documento de resumen](https://uniandes-my.sharepoint.com/:w:/r/personal/j_dejesus_uniandes_edu_co/Documents/Estrategias%20de%20pruebas%20iteracion%20%23v3.0.docx?d=wfc6b32dd018743cea5491b363a26d465&csf=1&web=1&e=oVn9Jc)
