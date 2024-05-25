@@ -20,6 +20,20 @@ En la gráfica del burndown chart se evidencia que durante la mayor parte del sp
 ## Estrategia de pruebas
 [Documento de resumen](https://uniandes-my.sharepoint.com/:w:/r/personal/j_dejesus_uniandes_edu_co/Documents/Estrategias%20de%20pruebas%20iteracion%20%23v3.0.docx?d=wfc6b32dd018743cea5491b363a26d465&csf=1&web=1&e=oVn9Jc)
 
+## Diseños
+### Diagrama de contexto
+![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/925ef57f-b3eb-4e08-a83d-ccc36c2e729d)
+
+### Diagrama de componentes 
+
+
+### Diagrama de paquetes
+
+
+### Diagrama de clases
+
+
+
 ## Deuda técnica
 * **Cache**
 
