@@ -33,6 +33,8 @@ En la gráfica del burndown chart se evidencia que durante la mayor parte del sp
 
 ### Diagrama de paquetes
 
+![image](https://github.com/Santiago9913/MISW4203-Moviles/assets/142267769/26ffc4db-a662-436a-9471-8f5490912f2a)
+
 
 ### Diagrama de clases
 
